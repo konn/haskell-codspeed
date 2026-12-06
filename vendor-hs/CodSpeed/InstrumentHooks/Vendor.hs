@@ -18,4 +18,4 @@ Kept in sync with @vendor\/instrument-hooks\/COMMIT@ by
 40
 -}
 instrumentHooksCommit :: String
-instrumentHooksCommit = "1ec92c8c9db59db2d0adc37f47d003d3db4e1c64"
+instrumentHooksCommit = "b8a85ec76ec832541cf0379a391d4014e63b1253"
